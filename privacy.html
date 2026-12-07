@@ -4,72 +4,702 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for Homivea Content Scheduler, a private local content management application.">
+  <meta name="theme-color" content="#304d40">
+
   <title>Privacy Policy | Homivea Content Scheduler</title>
+
   <style>
+    :root {
+      --green: #304d40;
+      --dark: #22372e;
+      --cream: #f6f3ed;
+      --light: #e9eee5;
+      --white: #ffffff;
+      --text: #303b34;
+      --muted: #68766d;
+      --border: #d9e1d7;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
     body {
-      font-family: Arial, sans-serif;
-      line-height: 1.7;
-      color: #27313b;
-      background: #f7f8fa;
       margin: 0;
-      padding: 32px 16px;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.8;
+      color: var(--text);
+      background: var(--cream);
     }
-    main {
-      max-width: 760px;
+
+    .container {
+      width: 92%;
+      max-width: 960px;
       margin: auto;
-      background: white;
-      padding: 36px;
-      border-radius: 12px;
     }
-    h1, h2 { color: #202c36; }
-    h1 { font-size: 28px; }
-    h2 { font-size: 19px; margin-top: 30px; }
-    a { color: #1765a3; }
-    .updated { color: #687481; }
+
+    header {
+      background: white;
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 20px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+    }
+
+    .logo {
+      width: 48px;
+      height: 48px;
+      background: var(--green);
+      color: white;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-family: Georgia, serif;
+      font-size: 34px;
+    }
+
+    .brand-name {
+      font-family: Georgia, serif;
+      font-size: 24px;
+      font-weight: bold;
+      color: var(--dark);
+      line-height: 1.3;
+    }
+
+    .brand-subtitle {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--green);
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    a:focus-visible {
+      outline: 3px solid #829b89;
+      outline-offset: 4px;
+    }
+
+    .hero {
+      background: var(--light);
+      padding: 50px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      color: var(--green);
+      text-transform: uppercase;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    h1, h2, h3 {
+      color: var(--dark);
+      line-height: 1.4;
+    }
+
+    h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(36px, 5vw, 48px);
+      margin: 12px 0;
+    }
+
+    h2 {
+      font-size: 22px;
+      margin-top: 35px;
+    }
+
+    h3 {
+      font-size: 17px;
+    }
+
+    .updated {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    main {
+      padding: 40px 0 60px;
+    }
+
+    .policy {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 40px;
+    }
+
+    .policy h2:first-child {
+      margin-top: 0;
+    }
+
+    .notice {
+      background: var(--light);
+      border-left: 4px solid var(--green);
+      padding: 20px;
+      border-radius: 5px;
+      margin: 25px 0;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    footer {
+      background: var(--dark);
+      color: #d9e4dc;
+      padding: 35px 0;
+      font-size: 14px;
+    }
+
+    footer a {
+      color: white;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      margin: 15px 0;
+    }
+
+    @media (max-width: 600px) {
+      .policy {
+        padding: 22px;
+      }
+
+      .hero {
+        padding: 35px 0;
+      }
+
+      h2 {
+        font-size: 20px;
+      }
+    }
   </style>
 </head>
+
 <body>
+
+<header>
+  <div class="container">
+    <nav aria-label="Main navigation">
+
+      <a class="brand" href="./">
+        <div class="logo" aria-hidden="true">H</div>
+        <div>
+          <div class="brand-name">Homivea</div>
+          <div class="brand-subtitle">
+            Content Scheduler
+          </div>
+        </div>
+      </a>
+
+      <a href="./">Back to Application Website</a>
+
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+
+    <div class="eyebrow">Privacy and Data Protection</div>
+
+    <h1>Privacy Policy</h1>
+
+    <p>Homivea Content Scheduler</p>
+
+    <p class="updated">
+      Last updated: December 8, 2026
+    </p>
+
+  </div>
+</section>
+
 <main>
-  <h1>Privacy Policy</h1>
-  <p><strong>Homivea Content Scheduler</strong></p>
-  <p class="updated">Last updated: November 29, 2026</p>
+  <div class="container">
+    <article class="policy">
 
-  <h2>1. About This Application</h2>
-  <p>Homivea Content Scheduler is a private content management application developed for Homivea, an Etsy shop selling home textile products.</p>
-  <p>The application is intended for authorized internal use to prepare, organize, schedule, publish, and evaluate Pinterest content. It is not offered as a public service.</p>
+      <h2>1. About This Application</h2>
 
-  <h2>2. Information Processed</h2>
-  <p>Depending on the features enabled, the application may process:</p>
-  <ul>
-    <li>Pinterest account and board identifiers.</li>
-    <li>Authorized Pinterest OAuth credentials.</li>
-    <li>Pin titles, descriptions, images, links, and publication records.</li>
-    <li>Pinterest analytics available through authorized API access.</li>
-    <li>Product information supplied by Homivea.</li>
-  </ul>
+      <p>
+        Homivea Content Scheduler is a private content
+        management application developed for Homivea,
+        an independent home textile and home decor
+        retailer operating an Etsy shop.
+      </p>
 
-  <h2>3. How Information Is Used</h2>
-  <p>Information is used to organize Pinterest content, manage authorized publication, prevent duplicate posts, monitor content performance, and support internal marketing decisions.</p>
-  <p>The application is not designed to automate follows, comments, likes, or other artificial engagement.</p>
+      <p>
+        The application is designed exclusively for
+        authorized internal business use on a locally
+        managed Windows computer. It is not offered
+        to external customers as a public service.
+      </p>
 
-  <h2>4. Storage and Security</h2>
-  <p>The application is designed to operate on a locally managed computer. Application records and credentials are intended to be stored locally with appropriate access controls.</p>
-  <p>OAuth credentials and other confidential information will not be intentionally published in public source code repositories or documentation.</p>
+      <p>
+        Its purpose is to organize Homivea's product
+        catalog, prepare original visual content,
+        review and select Pins, manage publication
+        schedules, and evaluate the performance of
+        Homivea's own marketing content.
+      </p>
 
-  <h2>5. Third-Party Services</h2>
-  <p>The application may communicate with Pinterest through its official API, subject to Pinterest's applicable terms and privacy policies.</p>
-  <p>Additional integrations, if introduced, will be reviewed before activation.</p>
+      <div class="notice">
+        <strong>Current integration status:</strong>
+        The application operates in a local test
+        environment. Live Pinterest API access,
+        automated publication and API-based analytics
+        are not currently enabled. These features
+        require appropriate authorization and
+        compliance verification before activation.
+      </div>
 
-  <h2>6. Data Retention and Deletion</h2>
-  <p>Application data will be retained only as needed for internal content management, publication tracking, and reporting.</p>
-  <p>Authorized operators may discontinue use, revoke Pinterest authorization, and delete locally stored application data.</p>
+      <h2>2. Information Processed</h2>
 
-  <h2>7. Changes to This Policy</h2>
-  <p>This policy may be updated to reflect changes in application functionality, integrations, or data handling practices.</p>
+      <h3>2.1 Homivea product and content information</h3>
 
-  <h2>8. Contact</h2>
-  <p>For privacy-related inquiries, please contact Homivea through its official Etsy shop:</p>
-  <p><a href="https://www.etsy.com/shop/Homivea">https://www.etsy.com/shop/Homivea</a></p>
+      <p>
+        The application may process business information
+        supplied directly by Homivea, including:
+      </p>
+
+      <ul>
+        <li>Etsy listing identifiers and product URLs.</li>
+        <li>Product titles, descriptions and categories.</li>
+        <li>Product tags and relevant product attributes.</li>
+        <li>Product photographs and media references.</li>
+        <li>Vela CSV exports supplied by the operator.</li>
+        <li>Locally prepared Pin designs and descriptions.</li>
+        <li>Content selection and approval records.</li>
+        <li>Local publication schedules and operational logs.</li>
+      </ul>
+
+      <h3>2.2 Pinterest information</h3>
+
+      <p>
+        If official Pinterest API access is approved
+        and enabled, the application may process
+        information necessary for its authorized
+        functionality, including:
+      </p>
+
+      <ul>
+        <li>Authorized Pinterest account information.</li>
+        <li>Account, board and Pin identifiers.</li>
+        <li>Pin content and publication information.</li>
+        <li>OAuth access and refresh tokens.</li>
+        <li>
+          Available analytics for Homivea's own
+          Pinterest content.
+        </li>
+      </ul>
+
+      <p>
+        Access will be limited to the information
+        required for the approved use case and
+        the permissions granted by the authorized
+        account holder.
+      </p>
+
+      <h3>2.3 Information not requested</h3>
+
+      <p>
+        The application is not intended to collect
+        Pinterest account passwords, session cookies,
+        payment card details, customer shipping
+        addresses, private customer messages or
+        unrelated personal information.
+      </p>
+
+      <h2>3. How Information Is Used</h2>
+
+      <p>
+        Information is processed for legitimate
+        internal content management and business
+        operations, including:
+      </p>
+
+      <ul>
+        <li>Organizing Homivea's product catalog.</li>
+        <li>Preparing relevant and original Pin content.</li>
+        <li>Reviewing product information and destination links.</li>
+        <li>Recording explicit content selection and approval.</li>
+        <li>Managing authorized publication schedules.</li>
+        <li>Reducing duplicate and repetitive content.</li>
+        <li>Reviewing authorized content performance.</li>
+        <li>Maintaining application security and reliability.</li>
+      </ul>
+
+      <p>
+        Pinterest information will not be used for
+        unrelated advertising targeting, data brokerage,
+        competitor profiling or unauthorized
+        cross-platform user tracking.
+      </p>
+
+      <h2>4. Pinterest Authorization and User Control</h2>
+
+      <p>
+        Any future Pinterest API integration will use
+        Pinterest's official OAuth authorization process.
+        The application will request only the permissions
+        necessary for its approved functionality.
+      </p>
+
+      <p>
+        The authorized operator must review and
+        specifically select each Pin intended for
+        publication. Preparing a draft or generating
+        a publishing schedule does not itself
+        authorize publication.
+      </p>
+
+      <p>
+        Material changes to previously approved content,
+        including its image, title, description,
+        destination link or board, require renewed
+        approval before publication.
+      </p>
+
+      <p>
+        The application is not designed to automate
+        follows, unfollows, likes, comments, messages
+        or artificial engagement.
+      </p>
+
+      <p>
+        It does not scrape Pinterest or attempt to
+        circumvent authentication requirements,
+        platform restrictions or enforcement mechanisms.
+      </p>
+
+      <h2>5. Local Storage and Security</h2>
+
+      <p>
+        The application is designed to operate on a
+        locally managed Windows computer using local
+        application files and a local database.
+      </p>
+
+      <p>
+        Homivea's own product information, authorized
+        source photographs, prepared content, local
+        schedules and approval records may be stored
+        locally as necessary for content management.
+      </p>
+
+      <p>
+        OAuth credentials, when obtained, will be
+        handled using appropriate local security
+        controls and will not be intentionally
+        exposed in logs, public repositories,
+        application screenshots or documentation.
+      </p>
+
+      <p>
+        Reasonable technical and organizational
+        safeguards will be used to protect application
+        information against unauthorized access,
+        accidental disclosure and misuse.
+      </p>
+
+      <h2>6. Pinterest API Data Retention</h2>
+
+      <p>
+        Information obtained through the Pinterest API
+        is subject to Pinterest's Developer Guidelines,
+        Developer and API Terms of Service, and any
+        applicable access restrictions.
+      </p>
+
+      <p>
+        Pinterest-derived information will not be
+        retained persistently unless its retention
+        is expressly permitted under applicable
+        Pinterest requirements.
+      </p>
+
+      <p>
+        Where persistent storage is not permitted,
+        information will be requested through the
+        authorized API when needed rather than
+        maintained in a permanent local archive.
+      </p>
+
+      <p>
+        Persistent storage of organic Pinterest
+        analytics and other API-derived records
+        will remain disabled until the applicable
+        retention requirements have been verified
+        and implemented.
+      </p>
+
+      <p>
+        Homivea's independently supplied product
+        information, original content, local approval
+        records and scheduling instructions are
+        managed separately from Pinterest API data.
+      </p>
+
+      <h2>7. Third-Party Services</h2>
+
+      <h3>Pinterest</h3>
+
+      <p>
+        Subject to approved access, the application
+        may communicate with Pinterest through its
+        official API to support authorized content
+        management and reporting.
+      </p>
+
+      <p>
+        Pinterest's handling of information is
+        governed by its own policies:
+      </p>
+
+      <ul>
+        <li>
+          <a href="https://policy.pinterest.com/en/privacy-policy">
+            Pinterest Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a href="https://policy.pinterest.com/en/developer-guidelines">
+            Pinterest Developer Guidelines
+          </a>
+        </li>
+
+        <li>
+          <a href="https://developers.pinterest.com/terms/">
+            Pinterest Developer and API Terms of Service
+          </a>
+        </li>
+      </ul>
+
+      <h3>Etsy and Vela</h3>
+
+      <p>
+        Product information may be imported from
+        files exported by Homivea through Vela.
+        The application does not require Etsy
+        customer credentials for this local
+        file-based workflow.
+      </p>
+
+      <p>
+        Product photographs will be obtained from
+        authorized sources. Automated media retrieval
+        will not be enabled unless the applicable
+        access and usage requirements are satisfied.
+      </p>
+
+      <p>
+        Etsy product links may include official
+        Share &amp; Save tracking links provided
+        by Etsy. Any resulting purchase attribution
+        or fee refund is managed by Etsy under
+        its own program terms.
+      </p>
+
+      <h3>GitHub Pages</h3>
+
+      <p>
+        The public application website and this
+        privacy policy are hosted through GitHub Pages.
+        GitHub may process technical website access
+        information under its own privacy policy.
+      </p>
+
+      <p>
+        The public website is separate from the
+        locally operated application and does not
+        provide access to its local database or
+        OAuth credentials.
+      </p>
+
+      <p>
+        <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">
+          GitHub Privacy Statement
+        </a>
+      </p>
+
+      <h2>8. Data Sharing and Artificial Intelligence</h2>
+
+      <p>
+        Homivea does not sell Pinterest API information
+        or disclose it to unrelated third parties,
+        advertising networks or data brokers.
+      </p>
+
+      <p>
+        Pinterest-derived information will not be
+        transferred to external artificial intelligence
+        services or used to train, fine-tune or improve
+        artificial intelligence or machine learning
+        models.
+      </p>
+
+      <p>
+        The application is not intended to create
+        profiles of Pinterest users or combine
+        information from unrelated Pinterest accounts.
+      </p>
+
+      <p>
+        Additional integrations will be reviewed for
+        privacy, security and platform compliance
+        before they are enabled.
+      </p>
+
+      <h2>9. Data Retention, Deletion and Revocation</h2>
+
+      <p>
+        Homivea's independently supplied application
+        records are retained only for necessary
+        business operations, security and applicable
+        legal obligations.
+      </p>
+
+      <p>
+        Pinterest-derived information is subject
+        to the separate restrictions described
+        in Section 6.
+      </p>
+
+      <p>
+        Authorized operators may discontinue the
+        application, revoke Pinterest authorization
+        through Pinterest's account settings, and
+        request deletion of locally stored information.
+      </p>
+
+      <p>
+        When Pinterest authorization is revoked,
+        further API access must cease. Associated
+        locally stored credentials and any
+        Pinterest-derived information that may
+        no longer lawfully be retained must be removed.
+      </p>
+
+      <h2>10. Cookies and Website Tracking</h2>
+
+      <p>
+        The public Homivea Content Scheduler website
+        does not implement its own advertising cookies,
+        tracking pixels or behavioral analytics scripts.
+      </p>
+
+      <p>
+        External services linked from this website
+        may use cookies or similar technologies
+        according to their respective policies.
+      </p>
+
+      <h2>11. Privacy Rights</h2>
+
+      <p>
+        Where applicable under relevant data protection
+        laws, individuals may request access to,
+        correction or deletion of personal information,
+        restriction of processing, or exercise other
+        applicable privacy rights.
+      </p>
+
+      <p>
+        Privacy-related requests may be submitted
+        through the contact channel provided below.
+      </p>
+
+      <h2>12. Changes to This Privacy Policy</h2>
+
+      <p>
+        This privacy policy may be updated to reflect
+        changes in application functionality,
+        integrations, data handling practices or
+        applicable legal and platform requirements.
+      </p>
+
+      <p>
+        Material changes will be reflected on this
+        page together with an updated revision date.
+      </p>
+
+      <h2>13. Contact</h2>
+
+      <p>
+        Homivea is responsible for the internal
+        operation of Homivea Content Scheduler.
+      </p>
+
+      <p>
+        For privacy-related inquiries, data deletion
+        requests or application questions, please
+        contact Homivea through its official Etsy shop:
+      </p>
+
+      <p>
+        <a href="https://homivea.etsy.com">
+          https://homivea.etsy.com
+        </a>
+      </p>
+
+      <p>
+        Application website:
+        <a href="https://homivea.github.io/homivea/">
+          https://homivea.github.io/homivea/
+        </a>
+      </p>
+
+    </article>
+  </div>
 </main>
+
+<footer>
+  <div class="container">
+
+    <strong>Homivea Content Scheduler</strong>
+
+    <p>
+      Private internal content management application.
+    </p>
+
+    <div class="footer-links">
+      <a href="./">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="https://homivea.etsy.com">Etsy Shop</a>
+    </div>
+
+    <p>
+      Homivea Content Scheduler is an independent
+      application and is not affiliated with,
+      endorsed by, or sponsored by Pinterest or Etsy.
+    </p>
+
+    <p>&copy; 2026 Homivea. All rights reserved.</p>
+
+  </div>
+</footer>
+
 </body>
 </html>
