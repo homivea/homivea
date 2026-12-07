@@ -4,72 +4,748 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy | Homivea Content Scheduler</title>
+  <meta name="description" content="Homivea Content Scheduler is a private content management application for preparing, reviewing and scheduling original home decor content.">
+  <meta name="theme-color" content="#304d40">
+  <title>Homivea Content Scheduler | Content Management</title>
+
   <style>
-    body {
-      font-family: Arial, sans-serif;
-      line-height: 1.7;
-      color: #27313b;
-      background: #f7f8fa;
-      margin: 0;
-      padding: 32px 16px;
+    :root {
+      --green: #304d40;
+      --dark: #22372e;
+      --cream: #f6f3ed;
+      --light: #e9eee5;
+      --white: #ffffff;
+      --text: #303b34;
+      --muted: #68766d;
+      --border: #d9e1d7;
     }
-    main {
-      max-width: 760px;
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+      background: var(--cream);
+      color: var(--text);
+    }
+
+    .container {
+      width: 92%;
+      max-width: 1120px;
       margin: auto;
-      background: white;
-      padding: 36px;
+    }
+
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 20px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .logo {
+      width: 48px;
+      height: 48px;
+      border-radius: 10px;
+      background: var(--green);
+      color: white;
+      display: grid;
+      place-items: center;
+      font-family: Georgia, serif;
+      font-size: 34px;
+    }
+
+    .brand-name {
+      font-family: Georgia, serif;
+      font-size: 24px;
+      font-weight: bold;
+      color: var(--dark);
+    }
+
+    .brand-subtitle {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+
+    a {
+      color: var(--green);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    a:focus-visible {
+      outline: 3px solid #829b89;
+      outline-offset: 4px;
+    }
+
+    .hero {
+      padding: 90px 0 75px;
+      background: linear-gradient(
+        120deg, #f6f3ed, #e3ebe1
+      );
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--green);
+    }
+
+    h1, h2, h3 {
+      color: var(--dark);
+      line-height: 1.3;
+    }
+
+    h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(38px, 6vw, 64px);
+      max-width: 850px;
+      margin: 20px 0;
+    }
+
+    h2 {
+      font-family: Georgia, serif;
+      font-size: 34px;
+      margin: 0 0 18px;
+    }
+
+    h3 {
+      font-size: 19px;
+      margin-top: 0;
+    }
+
+    .hero p {
+      max-width: 760px;
+      font-size: 19px;
+      color: var(--muted);
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 30px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 7px;
+      background: var(--green);
+      color: white;
+      font-weight: bold;
+      border: 1px solid var(--green);
+    }
+
+    .button.secondary {
+      background: transparent;
+      color: var(--green);
+    }
+
+    section {
+      padding: 65px 0;
+    }
+
+    .section-intro {
+      max-width: 800px;
+      color: var(--muted);
+      margin-bottom: 32px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      padding: 28px;
+      background: var(--white);
+      border: 1px solid var(--border);
       border-radius: 12px;
     }
-    h1, h2 { color: #202c36; }
-    h1 { font-size: 28px; }
-    h2 { font-size: 19px; margin-top: 30px; }
-    a { color: #1765a3; }
-    .updated { color: #687481; }
+
+    .card p {
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+
+    .card-number {
+      display: inline-block;
+      margin-bottom: 16px;
+      color: var(--green);
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .alternate {
+      background: var(--light);
+    }
+
+    .workflow {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 14px;
+      margin-top: 30px;
+    }
+
+    .step {
+      background: white;
+      padding: 23px 16px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .step-number {
+      display: grid;
+      place-items: center;
+      width: 36px;
+      height: 36px;
+      margin: 0 auto 12px;
+      background: var(--green);
+      color: white;
+      border-radius: 50%;
+    }
+
+    .step p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .status-panel {
+      border-left: 4px solid var(--green);
+      background: white;
+      padding: 30px;
+      border-radius: 6px;
+    }
+
+    .status-row {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .status-row:last-child {
+      border-bottom: none;
+    }
+
+    .status {
+      font-size: 14px;
+      font-weight: bold;
+      color: var(--green);
+    }
+
+    .pending {
+      color: #866b36;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      max-width: 700px;
+      margin: 15px auto;
+    }
+
+    .contact .buttons {
+      justify-content: center;
+    }
+
+    footer {
+      background: var(--dark);
+      color: #d9e4dc;
+      padding: 35px 0;
+      font-size: 14px;
+    }
+
+    footer a {
+      color: white;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      margin: 15px 0;
+    }
+
+    @media (max-width: 850px) {
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .workflow {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 560px) {
+      .grid, .workflow {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 55px 0;
+      }
+
+      section {
+        padding: 45px 0;
+      }
+
+      .nav-links {
+        gap: 14px;
+        font-size: 14px;
+      }
+
+      h2 {
+        font-size: 28px;
+      }
+    }
   </style>
 </head>
+
 <body>
+
+<header>
+  <div class="container">
+    <nav aria-label="Main navigation">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">H</div>
+        <div>
+          <div class="brand-name">Homivea</div>
+          <div class="brand-subtitle">
+            Content Scheduler
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#security">Security</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
 <main>
-  <h1>Privacy Policy</h1>
-  <p><strong>Homivea Content Scheduler</strong></p>
-  <p class="updated">Last updated: November 29, 2026</p>
 
-  <h2>1. About This Application</h2>
-  <p>Homivea Content Scheduler is a private content management application developed for Homivea, an Etsy shop selling home textile products.</p>
-  <p>The application is intended for authorized internal use to prepare, organize, schedule, publish, and evaluate Pinterest content. It is not offered as a public service.</p>
+  <section class="hero" id="about">
+    <div class="container">
 
-  <h2>2. Information Processed</h2>
-  <p>Depending on the features enabled, the application may process:</p>
-  <ul>
-    <li>Pinterest account and board identifiers.</li>
-    <li>Authorized Pinterest OAuth credentials.</li>
-    <li>Pin titles, descriptions, images, links, and publication records.</li>
-    <li>Pinterest analytics available through authorized API access.</li>
-    <li>Product information supplied by Homivea.</li>
-  </ul>
+      <div class="eyebrow">
+        Private Business Application
+      </div>
 
-  <h2>3. How Information Is Used</h2>
-  <p>Information is used to organize Pinterest content, manage authorized publication, prevent duplicate posts, monitor content performance, and support internal marketing decisions.</p>
-  <p>The application is not designed to automate follows, comments, likes, or other artificial engagement.</p>
+      <h1>Homivea Content Scheduler</h1>
 
-  <h2>4. Storage and Security</h2>
-  <p>The application is designed to operate on a locally managed computer. Application records and credentials are intended to be stored locally with appropriate access controls.</p>
-  <p>OAuth credentials and other confidential information will not be intentionally published in public source code repositories or documentation.</p>
+      <p>
+        A dedicated content management application
+        designed to help Homivea organize its product
+        catalog, prepare original visual content and
+        manage its Pinterest marketing workflow.
+      </p>
 
-  <h2>5. Third-Party Services</h2>
-  <p>The application may communicate with Pinterest through its official API, subject to Pinterest's applicable terms and privacy policies.</p>
-  <p>Additional integrations, if introduced, will be reviewed before activation.</p>
+      <p>
+        Developed exclusively for authorized internal
+        use by Homivea, an independent home textile
+        and home decor retailer.
+      </p>
 
-  <h2>6. Data Retention and Deletion</h2>
-  <p>Application data will be retained only as needed for internal content management, publication tracking, and reporting.</p>
-  <p>Authorized operators may discontinue use, revoke Pinterest authorization, and delete locally stored application data.</p>
+      <div class="buttons">
+        <a class="button" href="#features">
+          Explore Features
+        </a>
 
-  <h2>7. Changes to This Policy</h2>
-  <p>This policy may be updated to reflect changes in application functionality, integrations, or data handling practices.</p>
+        <a class="button secondary"
+           href="https://homivea.etsy.com">
+          Visit Our Etsy Shop
+        </a>
+      </div>
 
-  <h2>8. Contact</h2>
-  <p>For privacy-related inquiries, please contact Homivea through its official Etsy shop:</p>
-  <p><a href="https://www.etsy.com/shop/Homivea">https://www.etsy.com/shop/Homivea</a></p>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+
+      <div class="eyebrow">Application Features</div>
+
+      <h2>Organized content. Human control.</h2>
+
+      <p class="section-intro">
+        The application supports Homivea's internal
+        content preparation and marketing activities
+        using its own product information and images.
+      </p>
+
+      <div class="grid">
+
+        <article class="card">
+          <span class="card-number">01</span>
+          <h3>Product Catalog Management</h3>
+          <p>
+            Import product information from local CSV
+            files, organize listings and maintain
+            product records without creating
+            duplicate entries.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="card-number">02</span>
+          <h3>Original Content Creation</h3>
+          <p>
+            Prepare Pin designs using Homivea's own
+            product photographs, relevant descriptions
+            and accurate destination links.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="card-number">03</span>
+          <h3>Content Review and Approval</h3>
+          <p>
+            Review individual Pin previews, titles,
+            descriptions, images and destination
+            links before selecting content for
+            publication.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="card-number">04</span>
+          <h3>Publishing Calendar</h3>
+          <p>
+            Organize selected content into a
+            publishing calendar. Direct publication
+            through the official Pinterest API is
+            planned, subject to approved access.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="card-number">05</span>
+          <h3>Performance Review</h3>
+          <p>
+            Review content performance and identify
+            potential improvements. Live Pinterest
+            analytics integration requires authorized
+            API access and compliance with applicable
+            data handling requirements.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="card-number">06</span>
+          <h3>Duplicate Prevention</h3>
+          <p>
+            Maintain local content preparation and
+            approval records to reduce unnecessary
+            repetition and support responsible
+            publishing practices.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="alternate" id="workflow">
+    <div class="container">
+
+      <div class="eyebrow">How It Works</div>
+      <h2>From product catalog to approved content</h2>
+
+      <div class="workflow">
+
+        <div class="step">
+          <div class="step-number">1</div>
+          <strong>Import</strong>
+          <p>
+            Import Homivea's own product information.
+          </p>
+        </div>
+
+        <div class="step">
+          <div class="step-number">2</div>
+          <strong>Prepare</strong>
+          <p>
+            Create relevant visual content and
+            product descriptions.
+          </p>
+        </div>
+
+        <div class="step">
+          <div class="step-number">3</div>
+          <strong>Review</strong>
+          <p>
+            Inspect individual Pin previews and
+            destination links.
+          </p>
+        </div>
+
+        <div class="step">
+          <div class="step-number">4</div>
+          <strong>Approve</strong>
+          <p>
+            Explicitly select the Pins intended
+            for publication.
+          </p>
+        </div>
+
+        <div class="step">
+          <div class="step-number">5</div>
+          <strong>Schedule</strong>
+          <p>
+            Organize approved content for
+            authorized publication.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section id="status">
+    <div class="container">
+
+      <div class="eyebrow">Development Status</div>
+      <h2>Current application status</h2>
+
+      <p class="section-intro">
+        Homivea Content Scheduler is operational
+        in a private local Windows test environment.
+        It is not a publicly distributed application.
+      </p>
+
+      <div class="status-panel">
+
+        <div class="status-row">
+          <strong>Local Windows application</strong>
+          <span class="status">Operational</span>
+        </div>
+
+        <div class="status-row">
+          <strong>Product catalog import</strong>
+          <span class="status">Implemented</span>
+        </div>
+
+        <div class="status-row">
+          <strong>Pin creation and preview</strong>
+          <span class="status">Implemented</span>
+        </div>
+
+        <div class="status-row">
+          <strong>User review and approval</strong>
+          <span class="status">Implemented</span>
+        </div>
+
+        <div class="status-row">
+          <strong>Local publishing calendar</strong>
+          <span class="status">Implemented</span>
+        </div>
+
+        <div class="status-row">
+          <strong>Pinterest API integration</strong>
+          <span class="status pending">
+            Authorization required
+          </span>
+        </div>
+
+        <div class="status-row">
+          <strong>Live automated publication</strong>
+          <span class="status pending">
+            Not enabled
+          </span>
+        </div>
+
+        <div class="status-row">
+          <strong>Live Pinterest analytics</strong>
+          <span class="status pending">
+            Not enabled
+          </span>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="alternate" id="security">
+    <div class="container">
+
+      <div class="eyebrow">
+        Responsible Content Management
+      </div>
+
+      <h2>Privacy, security and user control</h2>
+
+      <p>
+        Homivea Content Scheduler is designed for
+        responsible management of Homivea's own
+        business content.
+      </p>
+
+      <div class="grid">
+
+        <article class="card">
+          <h3>Private Internal Use</h3>
+          <p>
+            The application is intended exclusively
+            for authorized Homivea operators.
+            It is not offered to external customers
+            as a public service.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Authorized Access</h3>
+          <p>
+            Any future Pinterest API connection
+            will use official authentication methods
+            and request only the permissions
+            necessary for approved functionality.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Human Approval</h3>
+          <p>
+            Content publication requires explicit
+            user selection and approval. The
+            application is not designed to automate
+            follows, likes, comments or artificial
+            engagement.
+          </p>
+        </article>
+
+      </div>
+
+      <p style="margin-top: 25px;">
+        The application does not scrape Pinterest,
+        collect Pinterest account passwords or
+        attempt to bypass platform access restrictions.
+        Future API functionality is subject to
+        Pinterest's Developer Guidelines and
+        applicable API Terms of Service.
+      </p>
+
+      <a class="button secondary" href="privacy.html">
+        Read Our Privacy Policy
+      </a>
+
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+
+      <div class="eyebrow">About Homivea</div>
+
+      <h2>Home textiles with character</h2>
+
+      <p>
+        Homivea is an independent home textile
+        retailer offering curtains, chair cushions
+        and home decor products through its
+        official Etsy shop.
+      </p>
+
+      <p>
+        Homivea Content Scheduler supports the
+        brand's internal content management and
+        marketing activities.
+      </p>
+
+      <div class="buttons">
+
+        <a class="button"
+           href="https://homivea.etsy.com">
+          Homivea on Etsy
+        </a>
+
+        <a class="button secondary"
+           href="https://www.pinterest.com/homivea/">
+          Homivea on Pinterest
+        </a>
+
+      </div>
+
+      <p>
+        For application inquiries or privacy-related
+        questions, please contact Homivea through
+        its official Etsy shop.
+      </p>
+
+    </div>
+  </section>
+
 </main>
+
+<footer>
+  <div class="container">
+
+    <strong>Homivea Content Scheduler</strong>
+
+    <p>
+      Private internal content management application.
+    </p>
+
+    <div class="footer-links">
+      <a href="#about">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="#contact">Contact</a>
+      <a href="https://homivea.etsy.com">Etsy Shop</a>
+    </div>
+
+    <p>
+      Homivea Content Scheduler is an independent
+      application and is not affiliated with,
+      endorsed by, or sponsored by Pinterest or Etsy.
+    </p>
+
+    <p>
+      &copy; 2026 Homivea. All rights reserved.
+    </p>
+
+  </div>
+</footer>
+
 </body>
 </html>
